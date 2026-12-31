@@ -298,6 +298,95 @@ footer{
   margin-top: 30px;
 }
 
+
+/* MOBILE RESPONSIVE DESIGN */
+
+@media (max-width: 600px) {
+
+  header {
+    height: auto;
+    flex-wrap: wrap;
+    padding: 15px;
+    justify-content: center;
+  }
+
+  header h3 {
+    font-size: 20px;
+    margin-left: 10px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 15px;
+    margin-left: 0;
+    padding-top: 15px;
+  }
+
+  .hero-banner {
+    height: 300px;
+  }
+
+  .hero-banner img {
+    height: 100%;
+    margin-top: 0;
+  }
+
+  .hero-content h2 {
+    font-size: 25px;
+    margin-right: 0;
+  }
+
+  .hero-content p {
+    font-size: 14px;
+  }
+
+  h4 {
+    font-size: 35px;
+    text-align: center;
+  }
+
+  .product-container,
+  .sneaker-container,
+  .watches-container {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 10px;
+    height: auto;
+  }
+
+  .product-card,
+  .sneaker-card,
+  .watches-card {
+    width: 100%;
+    height: auto;
+    margin-left: 0;
+  }
+
+  .product-card img,
+  .sneaker-card img,
+  .watches-card img {
+    height: 150px;
+  }
+
+  .btn3 {
+    margin-left: 0;
+  }
+
+  .btn6 {
+    width: 60%;
+    margin: 20px auto;
+    display: block;
+  }
+
+  footer {
+    height: auto;
+    margin-top: 40px;
+  }
+
+}
+
+
 /* MOBILE RESPONSIVE */
 
 @media (max-width: 600px) {
