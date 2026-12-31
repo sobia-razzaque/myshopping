@@ -1,9 +1,4 @@
-
-import { useState } from "react";
-
 function Header({ cart }) {
-
-  const [search, setSearch] = useState("");
 
   function handleSearch() {
     const products = document.getElementById("products");
