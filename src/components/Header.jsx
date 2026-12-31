@@ -8,7 +8,7 @@ function Header({ cart }) {
         behavior: "smooth"
       });
 
-      alert("Searching for: " + search);
+     
     }
   }
 
