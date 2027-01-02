@@ -107,7 +107,7 @@ return(
 </button>
        </div>
        <div className="watches-card">
-        <img src="/bag28.jpg" alt="bag"/>
+        <img src="/bag28.jpG" alt="bag"/>
         <h5>ROSE GOLD WATCH</h5>
         <p>Rs.5000</p>
          <button
@@ -116,7 +116,7 @@ return(
     setCart([...cart, {
       name: "FASHIONABLE SNEAKERS",
       price: 5000,
-      image: "/bag28.jpg"
+      image: "/bag28.jpG"
     }])
   }
 >
