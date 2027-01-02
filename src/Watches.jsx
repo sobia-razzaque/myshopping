@@ -114,7 +114,7 @@ return(
   className="btn3"
   onClick={() =>
     setCart([...cart, {
-      name: "FASHIONABLE SNEAKERS",
+      name: "ROSE GOLD WATCH",
       price: 5000,
       image: "/bag28.jpg"
     }])
